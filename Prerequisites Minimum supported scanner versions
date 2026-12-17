@@ -1,0 +1,172 @@
+Logo
+
+Ask
+Start Free
+Login
+Home
+AC/DC
+SonarQube Cloud
+SonarQube Server
+
+SonarQube Development Tools
+SonarQube Community Build
+
+
+Ask
+
+
+SonarQube CloudGetting started with SonarQube Cloud
+Choosing your server region
+SonarQube Cloud offers accounts in the EU, US, and AU (Australia) server regions. This page outlines the specific prerequisites, limitations, and setup details relevant for choosing your region.
+
+SonarQube Cloud accounts in the AU (Australia) server region require a Team (annual) or Enterprise plan subscription.
+
+SonarQube Cloud is available in three regions: EU (European Union), US (United States), and AU (Australia). Your choice of region determines where your data is stored and cannot be changed after sign-up. Use the comparison table below to choose the region that's right for you. New accounts are created in the EU region by default. To set up an account in the AU region, contact your Sonar sales representative.
+
+EU region
+US region
+AU region (contact sales)
+Instance URL (after sign-in)
+
+sonarcloud.io
+
+sonarqube.us
+
+sonarqube.au
+
+Data location
+
+European Union
+
+United States
+
+Australia
+
+Scanner version requirements
+
+None
+
+Minimum versions required (see Prerequisites)
+
+Minimum versions required (see Prerequisites)
+
+Slack integration
+
+Supported
+
+Not supported
+
+Not supported
+
+The AU region is available only through your Sonar sales representative. Please contact sales to set up an account.
+
+The EU and US login pages (sonarcloud.io/login and sonarqube.us/login) include a region toggle and default to the EU region. If your organization is in the US region, use the toggle to select the US region before signing in.
+
+The AU login page (sonarqube.au/login) does not include a region toggle. If your organization is in the AU region, sign in at sonarqube.au/login.
+
+When you request access to the AU region, Sonar authorizes your users to access that instance. As an end user, if you think you should have access, contact your SonarQube Cloud administrator.
+
+Limitations
+Access to the AU region requires a SonarQube Cloud Team (annual) or Enterprise plan and must be specifically requested from your sales representative.
+
+You currently cannot share or move data between the SonarQube Cloud EU, US, and Australia (AU) instances. To use another region, create a new organization there and import your repositories again. For access, subscription, and analysis setup, see the Move to another SonarQube Cloud server region page.
+
+The Slack integration is currently not supported in the SonarQube Cloud US and AU instances.
+
+The Atlassian Compass and HCP Terraform integrations are currently not supported in the SonarQube Cloud AU instance.
+
+Email notifications for the SonarQube Cloud AU instance are sent through a third-party service, and the data that service handles is stored in the EU.
+
+AI features in the SonarQube Cloud AU instance use the same global AI provider APIs as the EU and US instances. AI processing is not limited to the AU region.
+
+Prerequisites
+Minimum supported scanner versions
+Use the version in the table or a newer one. Each version is the first release of that scanner that supports the US region. The table is not a list of the latest versions: to find the current version of a scanner, open its page from the first column.
+
+Search
+Scanner
+First version with US region support
+How to set the region
+SonarScanner for Maven
+
+5.1.0.4751
+
+Pass -Dsonar.region=us.
+
+SonarScanner for Gradle
+
+6.1.0.5360
+
+Add systemProp.sonar.region=us to gradle.properties.
+
+SonarScanner for .NET
+
+10.1.1.111189
+
+Add /d:sonar.region=us to the begin step. The SONAR_REGION environment variable is not supported.
+
+SonarScanner for NPM
+
+4.3.0
+
+Pass -Dsonar.region=us, or set the SONAR_REGION environment variable to us.
+
+SonarScanner CLI
+
+7.1.0.4889
+
+Set sonar.region=us in sonar-project.properties, or set the SONAR_REGION environment variable to us.
+
+SonarScanner CLI Docker image
+
+11.3.0.1891
+
+Same as the SonarScanner CLI. See the Docker image and the CLI version.
+
+SonarScanner for Python
+
+1.0.1.1548
+
+Set the SONAR_REGION environment variable to us.
+
+SonarScanner for Cargo
+
+None. All versions support the US region.
+
+Add region = "us" to the [package.metadata.sonar] table in Cargo.toml.
+
+SonarQube Scan GitHub Action
+
+5.1.0
+
+Set the SONAR_REGION environment variable to us in the workflow.
+
+SonarCloud Scan Bitbucket Pipe
+
+4.1.0
+
+Add -Dsonar.region=us to the EXTRA_ARGS variable of the pipe.
+
+Azure DevOps extension for SonarQube Cloud
+
+3.2.0.1116
+
+Select the region when you add a SonarQube service connection to Azure Pipelines.
+
+CircleCI Orb
+
+3.0.0
+
+Add the SONAR_REGION environment variable, set to us, to your CircleCI context.
+
+GitLab CI
+
+Set by the scanner that the job runs.
+
+Define the SONAR_REGION CI/CD variable with the value us, and use at least the minimum version of the scanner that the job runs. For the SonarScanner CLI Docker image, the minimum is 11.3.0.1891. For SonarScanner for .NET, add /d:sonar.region=us to the begin step instead.
+
+Jenkins extension for SonarQube Cloud
+
+2.18.3
+
+Set the Server URL of the SonarQube installation to https://sonarqube.us. Do not set sonar.region in the job. The scanner that the job runs must also meet its minimum from this table.

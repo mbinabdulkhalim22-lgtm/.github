@@ -1,0 +1,27 @@
+in v8,sonarqube scan GitHub action uses GPG to validate the intergrity of the scanner CLI The SonarQube Scan GitHub Action version 8 uses GPG to validate the integrity of the Scanner CLI.
+The SonarQube Scan GitHub Action version 8 uses GPG to validate the integrity of the Scanner CLI. Please see this release note for the SonarQube Scan GitHub Action.
+in v7,the sonarqube scan GitHub action uses scanner cliv8
+The SonarQube Scan GitHub Action version 7 uses the Scanner CLI v8. Please see this release note for the SonarQube Scan GitHub Action.
+The main change on Scanner CLI v8 is related to the embedded JRE version which is now Java 21. Please see this release note for the SonarScanner CLI.
+in v6,The sonar scanqube GitHub action handles arguments differently
+The args input is parsed differently in v6. When updating to v6, you might have to update your workflow to change how arguments are quoted. See this release note for more information.
+in v5,sonarqube Scan GitHub action is not based on doker
+v3.1.0 and below of the GitHub Action are based on Docker: at every execution of the action, a dedicated docker container is spawned.
+
+The advantage of using container are primarily:
+
+isolation, since the SonarScanner gets only access to the directory where the project is checked out
+
+full control of the environment where the SonarScanner is executed, in terms of required utilities such as wget and keytool
+
+The use of Docker comes, however, with multiple disadvantages:
+
+issues with analyzers requiring access to a system-level directories, such as cache of dependencies in Java or Dart
+
+issues with DockerHub rate limit on peak workload scenarios
+
+requirement by GitHub to run as root user
+
+support for Docker-based actions limited to Linux - no Windows nor MacOS
+
+v5 does not have the Docker dependency, making the action composite. The action now runs in the environment of the runner executing the GitHub workflow.

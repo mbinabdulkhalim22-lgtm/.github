@@ -1,0 +1,11 @@
+Access to the AU region requires a SonarQube Cloud Team (annual) or Enterprise plan and must be specifically requested from your sales representative.
+
+You currently cannot share or move data between the SonarQube Cloud EU, US, and Australia (AU) instances. To use another region, create a new organization there and import your repositories again. For access, subscription, and analysis setup, see the Move to another SonarQube Cloud server region page.
+
+The Slack integration is currently not supported in the SonarQube Cloud US and AU instances.
+
+The Atlassian Compass and HCP Terraform integrations are currently not supported in the SonarQube Cloud AU instance.
+
+Email notifications for the SonarQube Cloud AU instance are sent through a third-party service, and the data that service handles is stored in the EU.
+
+AI features in the SonarQube Cloud AU instance use the same global AI provider APIs as the EU and US instances. AI processing is not limited to the AU region.

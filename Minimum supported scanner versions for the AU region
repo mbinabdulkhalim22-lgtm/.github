@@ -1,0 +1,88 @@
+Use the version in the table or a newer one. Each version is the first release of that scanner that supports the AU region.
+
+Scanner
+First version with AU region support
+How to set the region
+SonarScanner for Maven
+
+5.9.0.7382
+
+Pass -Dsonar.region=au.
+
+SonarScanner for Gradle
+
+7.6.0.18749
+
+Add systemProp.sonar.region=au to gradle.properties.
+
+SonarScanner for .NET
+
+12.1.0.12898
+
+Add /d:sonar.region=au to the begin step. The SONAR_REGION environment variable is not supported.
+
+SonarScanner for NPM
+
+5.1.0
+
+Pass -Dsonar.region=au, or set the SONAR_REGION environment variable to au.
+
+SonarScanner CLI
+
+8.4.0.16527
+
+Set sonar.region=au in sonar-project.properties, or set the SONAR_REGION environment variable to au.
+
+SonarScanner CLI Docker image
+
+12.4.0.4321
+
+Same as the SonarScanner CLI. See the Docker image and the CLI version.
+
+SonarScanner for Python
+
+1.11.0.6012
+
+Set the SONAR_REGION environment variable to au.
+
+SonarScanner for Cargo
+
+1.1.0-10172
+
+Add region = "au" to the [package.metadata.sonar] table in Cargo.toml.
+
+SonarQube Scan GitHub Action
+
+8.5.0
+
+Set the SONAR_REGION environment variable to au in the workflow.
+
+SonarCloud Scan Bitbucket Pipe
+
+5.1.0
+
+Add -Dsonar.region=au to the EXTRA_ARGS variable of the pipe.
+
+Azure DevOps extension for SonarQube Cloud
+
+4.4.0.12915
+
+Select the region when you add a SonarQube service connection to Azure Pipelines.
+
+CircleCI Orb
+
+4.1.0
+
+Set SONAR_REGION to au in your CircleCI context.
+
+GitLab CI
+
+Set by the scanner that the job runs.
+
+Define the SONAR_REGION CI/CD variable with the value au, and use at least the minimum version of the scanner that the job runs. For the SonarScanner CLI Docker image, the minimum is 12.4.0.4321. For SonarScanner for .NET, add /d:sonar.region=au to the begin step instead.
+
+Jenkins extension for SonarQube Cloud
+
+2.19.1
+
+In the Jenkins extension setup, set the Server URL to https://sonarqube.au. Do not set sonar.region in the job. The scanner that the job runs must also meet its minimum version from this table.

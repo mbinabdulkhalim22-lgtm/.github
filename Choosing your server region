@@ -1,0 +1,61 @@
+AC/DC
+SonarQube Cloud
+SonarQube Server
+
+SonarQube Development Tools
+SonarQube Community Build
+
+
+Ask
+
+
+SonarQube CloudGetting started with SonarQube Cloud
+Choosing your server region
+SonarQube Cloud offers accounts in the EU, US, and AU (Australia) server regions. This page outlines the specific prerequisites, limitations, and setup details relevant for choosing your region.
+
+SonarQube Cloud accounts in the AU (Australia) server region require a Team (annual) or Enterprise plan subscription.
+
+SonarQube Cloud is available in three regions: EU (European Union), US (United States), and AU (Australia). Your choice of region determines where your data is stored and cannot be changed after sign-up. Use the comparison table below to choose the region that's right for you. New accounts are created in the EU region by default. To set up an account in the AU region, contact your Sonar sales representative.
+
+EU region
+US region
+AU region (contact sales)
+Instance URL (after sign-in)
+
+sonarcloud.io
+
+sonarqube.us
+
+sonarqube.au
+
+Data location
+
+European Union
+
+United States
+
+Australia
+
+Scanner version requirements
+
+None
+
+Minimum versions required (see Prerequisites)
+
+Minimum versions required (see Prerequisites)
+
+Slack integration
+
+Supported
+
+Not supported
+
+Not supported
+
+The AU region is available only through your Sonar sales representative. Please contact sales to set up an account.
+
+The EU and US login pages (sonarcloud.io/login and sonarqube.us/login) include a region toggle and default to the EU region. If your organization is in the US region, use the toggle to select the US region before signing in.
+
+The AU login page (sonarqube.au/login) does not include a region toggle. If your organization is in the AU region, sign in at sonarqube.au/login.
+
+?When you request access to the AU region, Sonar authorizes your users to access that instance. As an end user, if you think you should have access, contact your SonarQube Cloud administrator.

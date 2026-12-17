@@ -1,0 +1,5 @@
+GitHub does not expose repository secrets to workflows triggered by a pull request from a fork. Because your SONAR_TOKEN is a secret, a single combined build-and-analyze workflow cannot run on fork pull requests. Secretless analysis does not support pull requests from forks, because GitHub does not grant them the id-token: write permission. The workflows in this section use the SONAR_TOKEN secret.
+
+Automatic Analysis supports fork pull requests without any extra setup, but does not produce coverage data. If you need CI-based analysis with coverage on fork pull requests, split the work across three workflows: one for regular (non-fork) pull requests, one that builds fork code without exposing secrets, and one that runs the Sonar analysis with secrets but never executes fork-provided code.
+
+!Checking out a fork's code in a workflow that has access to secrets is a sensitive pattern, even when that code is never executed. Validate every value you pull from the fork's pull request before using it, and keep the analysis job's permissions as narrow as possible.

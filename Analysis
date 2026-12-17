@@ -1,0 +1,33 @@
+You should follow the in-product tutorial when creating a new project. When it’s time to Choose your Analysis Method during setup, select With GitHub Actions. You can also access the tutorials for an existing project by going to Your Project > Administration > Analysis Method.
+
+The tutorial will walk you through the precise steps to set up the analysis but the basic steps are these:
+
+Authenticate your workflow to SonarQube Cloud with one of these options:
+
+Use secretless analysis, where the workflow requests a short-lived token and you store nothing. See the Secretless analysis page.
+
+Define the SONAR_TOKEN environment variable in your repository by setting up a GitHub Secret. The SONAR_TOKEN identifies and authenticates you to SonarQube Cloud. The tutorial will provide the precise value for your specific account. To generate the token, see:
+
+From the Team plan: Scoped Organization Tokens.
+
+With the Free plan: Managing personal access tokens.
+
+Set the parameters used to connect to the instance and identify the project. See:
+
+Server connection
+
+Project identification
+
+The tutorial will be populated with the correct values for your specific account. The parameters are set differently depending on your project type:
+
+In the pom.xml for Java Maven projects.
+
+In the build.gradle file for Java Gradle projects.
+
+In the SonarScanner command line for .NET projects.
+
+In the sonar-project.properties file for other types of projects.
+
+You can also add additional analysis parameters to further specify your analysis details. For more information about analysis parameters setup, see Configuration overview.
+
+Set up your workflow file that defines the steps of your build. In addition to the usual steps that build your project, you need to invoke the SonarScanner to perform the analysis of your code. For more information, see Setting up your workflow file.
